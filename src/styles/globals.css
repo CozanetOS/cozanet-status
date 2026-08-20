@@ -3,5 +3,9 @@
 @tailwind utilities;
 
 html {
-  @apply bg-gray-900 text-gray-100;
+  @apply bg-slate-950 text-slate-100;
+}
+
+body {
+  @apply bg-slate-950 text-slate-100;
 }
